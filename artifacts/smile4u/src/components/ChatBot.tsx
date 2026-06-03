@@ -10,7 +10,7 @@ const BOT_RESPONSES: Record<string, string> = {
   "Book an Appointment": "You can book an appointment by filling out the contact form, calling +91 98926 16242, or messaging us on WhatsApp. We'll confirm your slot within 1-2 hours!",
   "Clinic Timings": "We are open Monday to Saturday from 10:00 AM to 10:00 PM, and on Sundays from 10:30 AM to 2:00 PM.",
   "Services Offered": "We offer Root Canal Treatment, Dental Implants, Teeth Whitening, Orthodontic Braces & Aligners, Pediatric Dentistry, Fillings, Extractions, Complete Dentures, and much more!",
-  "Location & Address": "We are located at Bhushan Dental Clinic, Naya Gaon, Bihar – 841217, India. Led by Dr. Aditya Bhushan.",
+  "Location & Address": "We are located at Bhushan Dental Clinic, Nayagaon, Bihar – 841217, India. Led by Dr. Aditya Bhushan.",
   "Emergency Contact": "For dental emergencies, call +91 98926 16242 immediately. We provide priority care for severe pain and dental injuries.",
   "WhatsApp Us": "You can reach Dr. Aditya Bhushan on WhatsApp at +91 98926 16242. Tap the green button on screen to message us instantly!",
 };

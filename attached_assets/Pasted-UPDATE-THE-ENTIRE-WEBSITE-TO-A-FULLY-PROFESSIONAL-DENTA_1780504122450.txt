@@ -1,0 +1,299 @@
+UPDATE THE ENTIRE WEBSITE TO A FULLY PROFESSIONAL DENTAL CLINIC WEBSITE
+
+Clinic Name:
+**Bhushan Dental Clinic**
+(or Dr. Bhushan Dental Clinic where appropriate)
+
+---
+
+## IMPORTANT CHANGES
+
+1. REMOVE MEDIA PAGE
+
+Delete the Media page completely from:
+
+* Navigation Menu
+* Footer
+* Mobile Menu
+* Any internal links
+
+No Media section should remain anywhere.
+
+---
+
+2. LOCATION UPDATE
+
+Remove ALL Mumbai references from the website.
+
+Replace every address with:
+
+Bhushan Dental Clinic
+Nayagaon, Bihar
+PIN Code: 841217
+India
+
+IMPORTANT:
+Use "Nayagaon, Bihar"
+NOT "Naya Gaon"
+NOT Mumbai
+
+Search the entire project and replace every Mumbai-related address, map, content, SEO text, footer text, and contact section.
+
+---
+
+3. PHONE NUMBER UPDATE
+
+Replace every phone number on the website with:
+
+9892616242
+
+This includes:
+
+* Header
+* Footer
+* Contact page
+* Floating buttons
+* Appointment forms
+* Mobile menu
+* Call buttons
+
+---
+
+4. DOCTOR SECTION
+
+Remove all existing doctors.
+
+Keep only ONE doctor:
+
+Dr. Aditya Bhushan
+
+Designation:
+Chief Dental Surgeon
+Founder & Lead Dentist
+
+Change section heading:
+
+"Meet Dr. Aditya Bhushan"
+
+Add professional doctor profile and clinic introduction.
+
+---
+
+5. APPOINTMENT BOOKING SYSTEM
+
+The appointment system must be professional and fully functional.
+
+Required Fields:
+
+* Patient Name
+* Phone Number
+* Email
+* Appointment Date
+* Preferred Time
+* Treatment Required
+* Message
+
+Form validation required.
+
+Show success message after submission.
+
+---
+
+6. WHATSAPP INTEGRATION (VERY IMPORTANT)
+
+After clicking "Book Appointment":
+
+Automatically redirect to WhatsApp.
+
+WhatsApp Number:
+9892616242
+
+Generate a pre-filled message automatically containing:
+
+Patient Name
+Phone Number
+Appointment Date
+Appointment Time
+Treatment Selected
+Patient Message
+
+Example:
+
+Hello Dr. Aditya Bhushan,
+
+I would like to book an appointment.
+
+Name: John Doe
+Phone: 9876543210
+Date: 15 June 2026
+Time: 11:00 AM
+Treatment: Root Canal Treatment
+
+Message:
+Need consultation.
+
+Please confirm my appointment.
+
+The WhatsApp message should be generated dynamically from the form fields.
+
+---
+
+7. GOOGLE SHEETS INTEGRATION
+
+VERY IMPORTANT.
+
+Every appointment submission should automatically save to Google Sheets.
+
+Create integration using:
+
+Google Apps Script + Google Sheets
+
+Save:
+
+* Timestamp
+* Name
+* Phone
+* Email
+* Date
+* Time
+* Treatment
+* Message
+
+Workflow:
+
+User submits form
+↓
+Data saves in Google Sheet
+↓
+Success confirmation shown
+↓
+User redirected to WhatsApp
+
+Both actions must happen.
+
+---
+
+8. TREATMENTS SECTION
+
+Every treatment card must have:
+
+"Learn More"
+
+When clicked, open a dedicated treatment page with:
+
+* Overview
+* Symptoms
+* Procedure
+* Benefits
+* Recovery
+* FAQ
+
+Create detailed pages for:
+
+* Root Canal Treatment
+* Dental Implants
+* Braces & Aligners
+* Teeth Whitening
+* Pediatric Dentistry
+* Tooth Extraction
+* Dental Cleaning
+* Cosmetic Dentistry
+
+No placeholder content.
+
+Use professional dental content.
+
+---
+
+9. CLICKABLE WEBSITE
+
+Ensure every element works properly:
+
+* Buttons
+* Navigation Links
+* Learn More Buttons
+* Contact Buttons
+* Call Buttons
+* WhatsApp Buttons
+* Appointment Buttons
+
+No broken links.
+
+---
+
+10. NEW PROFESSIONAL LOGO
+
+Remove existing branding.
+
+Create a clean modern dental logo.
+
+Requirements:
+
+* Tooth Icon
+* Premium Professional Design
+* White + Navy Blue + Blue Theme
+* Clinic Name:
+  Bhushan Dental Clinic
+
+Use logo in:
+
+* Header
+* Footer
+* Favicon
+* Loading Icon
+
+---
+
+11. CONTACT PAGE
+
+Create professional contact section.
+
+Display:
+
+Bhushan Dental Clinic
+Nayagaon, Bihar
+841217
+India
+
+Phone:
+9892616242
+
+Include:
+
+* Google Map
+* Contact Form
+* WhatsApp Button
+* Call Button
+
+---
+
+12. SEO OPTIMIZATION
+
+Update all SEO data.
+
+Title:
+Bhushan Dental Clinic | Complete Dental Care in Bihar
+
+Meta Description:
+Bhushan Dental Clinic provides Root Canal Treatment, Dental Implants, Braces, Teeth Whitening and complete dental care in Nayagaon, Bihar.
+
+Update all Open Graph and social sharing tags.
+
+---
+
+13. FINAL CLEANUP
+
+Remove:
+
+* Smile 4U branding
+* Smile4U branding
+* Media page
+* Dummy doctors
+* Mumbai references
+* Placeholder content
+* Demo text
+* Unused images
+
+Replace everything with real Bhushan Dental Clinic branding.
+
+Website should look modern, premium, trustworthy, mobile-friendly and production-ready.

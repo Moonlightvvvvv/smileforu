@@ -16,7 +16,7 @@ export default function About() {
             </span>
             <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6">Our Legacy of Excellence</h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              Bhushan Dental Clinic is dedicated to delivering professional, compassionate dental care in Naya Gaon, Bihar — combining modern treatment methods with a genuine commitment to patient well-being.
+              Bhushan Dental Clinic is dedicated to delivering professional, compassionate dental care in Nayagaon, Bihar — combining modern treatment methods with a genuine commitment to patient well-being.
             </p>
           </motion.div>
         </div>

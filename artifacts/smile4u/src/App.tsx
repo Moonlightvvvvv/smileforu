@@ -16,7 +16,6 @@ import About from "@/pages/about";
 import Treatments from "@/pages/treatments";
 import Gallery from "@/pages/gallery";
 import Testimonials from "@/pages/testimonials";
-import Media from "@/pages/media";
 import Blog from "@/pages/blog";
 import Contact from "@/pages/contact";
 
@@ -33,7 +32,6 @@ function Router() {
           <Route path="/treatments" component={Treatments} />
           <Route path="/gallery" component={Gallery} />
           <Route path="/testimonials" component={Testimonials} />
-          <Route path="/media" component={Media} />
           <Route path="/blog" component={Blog} />
           <Route path="/contact" component={Contact} />
           <Route component={NotFound} />

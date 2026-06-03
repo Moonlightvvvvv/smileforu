@@ -43,7 +43,7 @@ const featuredServices = [
 
 const testimonials = [
   { name: "Priya S.", location: "Bihar", treatment: "Dental Implants", quote: "Dr. Aditya Bhushan transformed my smile completely. The implants look and feel like natural teeth! Highly recommend Bhushan Dental Clinic for excellent care." },
-  { name: "Rahul K.", location: "Naya Gaon", treatment: "Pediatric Care", quote: "My daughter used to fear dentists. Dr. Bhushan made her love coming here. The environment is so calming and professional." },
+  { name: "Rahul K.", location: "Nayagaon", treatment: "Pediatric Care", quote: "My daughter used to fear dentists. Dr. Bhushan made her love coming here. The environment is so calming and professional." },
   { name: "Fatima A.", location: "Bihar", treatment: "Root Canal", quote: "Best root canal experience — completely painless! The clinic is clean and Dr. Bhushan is very gentle and thorough." },
 ];
 
@@ -93,7 +93,7 @@ export default function Home() {
                 Trusted Dental Care in Bihar
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                Bhushan Dental Clinic is dedicated to delivering professional, compassionate dental care to families in Naya Gaon, Bihar. Led by Dr. Aditya Bhushan, we combine modern treatment methods with a genuine focus on patient comfort and lasting oral health.
+                Bhushan Dental Clinic is dedicated to delivering professional, compassionate dental care to families in Nayagaon, Bihar. Led by Dr. Aditya Bhushan, we combine modern treatment methods with a genuine focus on patient comfort and lasting oral health.
               </p>
               <div className="space-y-3 mb-10">
                 {[
@@ -183,7 +183,7 @@ export default function Home() {
                   </div>
                   <h3 className="text-3xl font-serif font-bold text-foreground mb-1">Dr. Aditya Bhushan</h3>
                   <p className="text-muted-foreground text-sm font-medium mb-2">Chief Dental Surgeon & Founder</p>
-                  <p className="text-muted-foreground text-sm mb-6">Bhushan Dental Clinic, Naya Gaon, Bihar</p>
+                  <p className="text-muted-foreground text-sm mb-6">Bhushan Dental Clinic, Nayagaon, Bihar</p>
                   <div className="h-px w-12 bg-accent/30 mb-6" />
                   <p className="text-muted-foreground text-sm leading-relaxed mb-6">
                     Dr. Aditya Bhushan provides comprehensive dental care with a focus on patient comfort, modern treatment methods, and long-term oral health. His patient-first approach has made Bhushan Dental Clinic a trusted name in Bihar.

@@ -25,7 +25,7 @@ export function HeroSection() {
               className="inline-block py-1.5 px-4 rounded-full text-sm font-semibold mb-6 border"
               style={{ background: "hsl(356 68% 47% / 0.08)", color: crimsonRed, borderColor: "hsl(356 68% 47% / 0.2)" }}
             >
-              Bhushan Dental Clinic — Naya Gaon, Bihar
+              Bhushan Dental Clinic — Nayagaon, Bihar
             </motion.span>
 
             <h1 className="text-5xl md:text-7xl font-serif font-bold text-foreground leading-[1.08] mb-6">

@@ -33,7 +33,7 @@ export default function Contact() {
                     <h4 className="font-bold text-lg mb-1">Clinic Address</h4>
                     <p className="text-muted-foreground leading-relaxed">
                       Bhushan Dental Clinic,<br />
-                      Naya Gaon,<br />
+                      Nayagaon,<br />
                       Bihar – 841217, India
                     </p>
                   </div>
@@ -108,25 +108,25 @@ export default function Contact() {
         </div>
       </div>
 
-      {/* Map — Naya Gaon, Bihar */}
+      {/* Map — Nayagaon, Bihar */}
       <section className="mt-8">
         <div className="relative h-[400px] w-full overflow-hidden shadow-2xl">
           <div className="absolute inset-0 z-10 pointer-events-none bg-gradient-to-b from-background/30 to-transparent h-8" />
           <iframe
-            src="https://maps.google.com/maps?q=Naya+Gaon+Bihar+841217+India&output=embed&z=14"
+            src="https://maps.google.com/maps?q=Nayagaon+Bihar+841217+India&output=embed&z=14"
             width="100%" height="100%"
             style={{ border: 0 }}
             allowFullScreen loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Bhushan Dental Clinic — Naya Gaon, Bihar 841217"
+            title="Bhushan Dental Clinic — Nayagaon, Bihar 841217"
           />
         </div>
         <div className="bg-foreground text-white py-4 px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <MapPin className="w-5 h-5 text-primary shrink-0" />
-            <span className="text-sm text-white/80">Bhushan Dental Clinic, Naya Gaon, Bihar – 841217, India</span>
+            <span className="text-sm text-white/80">Bhushan Dental Clinic, Nayagaon, Bihar – 841217, India</span>
           </div>
-          <a href="https://maps.google.com/?q=Naya+Gaon+Bihar+841217+India" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-primary hover:text-white transition-colors whitespace-nowrap">
+          <a href="https://maps.google.com/?q=Nayagaon+Bihar+841217+India" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-primary hover:text-white transition-colors whitespace-nowrap">
             Get Directions →
           </a>
         </div>

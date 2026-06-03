@@ -27,7 +27,6 @@ export function Navbar() {
     { name: "Treatments", path: "/treatments" },
     { name: "Gallery", path: "/gallery" },
     { name: "Testimonials", path: "/testimonials" },
-    { name: "Media", path: "/media" },
     { name: "Blog", path: "/blog" },
     { name: "Contact", path: "/contact" },
   ];

@@ -12,7 +12,7 @@ export function Footer() {
             <h3 className="text-2xl font-serif font-bold mb-1 text-white">Bhushan Dental Clinic</h3>
             <p className="text-primary text-sm font-medium mb-4">Dr. Aditya Bhushan</p>
             <p className="text-muted/80 mb-6 text-sm leading-relaxed">
-              Professional dental care in Naya Gaon, Bihar. Comprehensive treatments delivered with a
+              Professional dental care in Nayagaon, Bihar. Comprehensive treatments delivered with a
               focus on patient comfort, modern methods, and long-term oral health.
             </p>
             <div className="flex gap-4">
@@ -28,7 +28,7 @@ export function Footer() {
           <div>
             <h4 className="font-serif text-xl mb-4 text-white">Quick Links</h4>
             <ul className="space-y-3">
-              {["Home", "About", "Treatments", "Gallery", "Testimonials", "Contact"].map((link) => (
+              {["Home", "About", "Treatments", "Gallery", "Testimonials", "Blog", "Contact"].map((link) => (
                 <li key={link}>
                   <Link href={link === "Home" ? "/" : `/${link.toLowerCase()}`}>
                     <div className="text-muted/80 hover:text-white transition-colors cursor-pointer text-sm">
@@ -48,7 +48,7 @@ export function Footer() {
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                 <span>
                   Bhushan Dental Clinic,<br />
-                  Naya Gaon,<br />
+                  Nayagaon,<br />
                   Bihar – 841217, India
                 </span>
               </li>
@@ -93,7 +93,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-white/10 mt-12 pt-8 text-center text-sm text-muted/60">
-          <p>&copy; {new Date().getFullYear()} Bhushan Dental Clinic, Naya Gaon, Bihar. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Bhushan Dental Clinic, Nayagaon, Bihar. All rights reserved.</p>
         </div>
       </div>
     </footer>
