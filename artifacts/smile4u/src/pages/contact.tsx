@@ -33,7 +33,8 @@ export default function Contact() {
                     <h4 className="font-bold text-lg mb-1">Clinic Address</h4>
                     <p className="text-muted-foreground leading-relaxed">
                       Bhushan Dental Clinic,<br />
-                      Nayagaon,<br />
+                      1st Floor, Sahu Complex,<br />
+                      Main Road, Nayagaon,<br />
                       Bihar – 841217, India
                     </p>
                   </div>
@@ -53,8 +54,8 @@ export default function Contact() {
                   <div className="w-12 h-12 bg-accent/10 rounded-2xl flex items-center justify-center shrink-0"><Mail className="w-6 h-6 text-accent" /></div>
                   <div>
                     <h4 className="font-bold text-lg mb-1">Email</h4>
-                    <a href="mailto:info@bhushandental.in" className="text-muted-foreground hover:text-accent transition-colors" data-testid="contact-email">
-                      info@bhushandental.in
+                    <a href="mailto:adityabhushan0004@gmail.com" className="text-muted-foreground hover:text-accent transition-colors" data-testid="contact-email">
+                      adityabhushan0004@gmail.com
                     </a>
                   </div>
                 </div>
@@ -69,12 +70,8 @@ export default function Contact() {
               </div>
               <div className="space-y-3">
                 <div className="flex justify-between items-center py-2 border-b border-border/40">
-                  <span className="text-muted-foreground">Monday – Saturday</span>
-                  <span className="font-bold text-accent">10:00 AM – 10:00 PM</span>
-                </div>
-                <div className="flex justify-between items-center py-2">
-                  <span className="text-muted-foreground">Sunday</span>
-                  <span className="font-bold text-accent">10:30 AM – 2:00 PM</span>
+                  <span className="text-muted-foreground">Monday – Sunday</span>
+                  <span className="font-bold text-accent">10:00 AM – 6:00 PM</span>
                 </div>
               </div>
             </motion.div>
@@ -124,7 +121,7 @@ export default function Contact() {
         <div className="bg-foreground text-white py-4 px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-3">
             <MapPin className="w-5 h-5 text-primary shrink-0" />
-            <span className="text-sm text-white/80">Bhushan Dental Clinic, Nayagaon, Bihar – 841217, India</span>
+            <span className="text-sm text-white/80">Bhushan Dental Clinic, 1st Floor Sahu Complex, Main Road, Nayagaon, Bihar – 841217</span>
           </div>
           <a href="https://maps.google.com/?q=Nayagaon+Bihar+841217+India" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-primary hover:text-white transition-colors whitespace-nowrap">
             Get Directions →

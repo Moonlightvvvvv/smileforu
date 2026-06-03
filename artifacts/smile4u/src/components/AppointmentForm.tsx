@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -31,22 +31,20 @@ const TREATMENT_LABELS: Record<string, string> = {
   "other": "Other / Not Sure",
 };
 
-function generateTimeSlots(isSunday: boolean): string[] {
+function generateTimeSlots(): string[] {
   const slots: string[] = [];
-  let h = isSunday ? 10 : 10;
-  let m = isSunday ? 30 : 0;
-  const endH = isSunday ? 14 : 22;
-
-  while (h < endH || (h === endH && m === 0 && !isSunday)) {
+  let h = 10, m = 0;
+  while (h < 18) {
     const period = h < 12 ? "AM" : "PM";
-    const displayH = h === 0 ? 12 : h > 12 ? h - 12 : h;
+    const displayH = h > 12 ? h - 12 : h;
     slots.push(`${displayH}:${m === 0 ? "00" : "30"} ${period}`);
     m += 30;
     if (m >= 60) { m -= 60; h += 1; }
-    if (isSunday && h >= 14) break;
   }
   return slots;
 }
+
+const ALL_TIME_SLOTS = generateTimeSlots();
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -96,9 +94,7 @@ export function AppointmentForm() {
     defaultValues: { name: "", phone: "", email: "", treatment: "", date: "", time: "", message: "" },
   });
 
-  const selectedDate = form.watch("date");
-  const isSunday = useMemo(() => selectedDate ? new Date(selectedDate + "T00:00:00").getDay() === 0 : false, [selectedDate]);
-  const timeSlots = useMemo(() => generateTimeSlots(isSunday), [isSunday]);
+  const timeSlots = ALL_TIME_SLOTS;
 
   async function onSubmit(values: FormValues) {
     setStatus("loading");
@@ -169,10 +165,9 @@ export function AppointmentForm() {
             <FormItem>
               <FormLabel className="flex items-center gap-1.5"><Clock className="w-3.5 h-3.5 text-primary" />Preferred Time</FormLabel>
               <Select onValueChange={field.onChange} value={field.value}>
-                <FormControl><SelectTrigger className="bg-white rounded-xl" data-testid="form-time"><SelectValue placeholder="Select a time slot" /></SelectTrigger></FormControl>
+                <FormControl><SelectTrigger className="bg-white rounded-xl" data-testid="form-time"><SelectValue placeholder="Select time slot" /></SelectTrigger></FormControl>
                 <SelectContent className="max-h-60">
-                  {isSunday && <div className="px-3 py-2 text-xs text-muted-foreground bg-amber-50 border-b">Sunday: 10:30 AM – 2:00 PM</div>}
-                  {!isSunday && selectedDate && <div className="px-3 py-2 text-xs text-muted-foreground bg-muted/50 border-b">Mon–Sat: 10:00 AM – 10:00 PM</div>}
+                  <div className="px-3 py-2 text-xs text-muted-foreground bg-muted/50 border-b">Mon – Sun: 10:00 AM – 6:00 PM</div>
                   {timeSlots.map((s) => <SelectItem key={s} value={s}>{s}</SelectItem>)}
                 </SelectContent>
               </Select>

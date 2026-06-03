@@ -48,7 +48,8 @@ export function Footer() {
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                 <span>
                   Bhushan Dental Clinic,<br />
-                  Nayagaon,<br />
+                  1st Floor, Sahu Complex,<br />
+                  Main Road, Nayagaon,<br />
                   Bihar – 841217, India
                 </span>
               </li>
@@ -60,8 +61,8 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary shrink-0" />
-                <a href="mailto:info@bhushandardental.in" className="hover:text-white transition-colors">
-                  info@bhushandental.in
+                <a href="mailto:adityabhushan0004@gmail.com" className="hover:text-white transition-colors">
+                  adityabhushan0004@gmail.com
                 </a>
               </li>
             </ul>
@@ -72,12 +73,8 @@ export function Footer() {
             <h4 className="font-serif text-xl mb-4 text-white">Opening Hours</h4>
             <ul className="space-y-3 text-sm text-muted/80">
               <li className="flex justify-between border-b border-white/10 pb-2">
-                <span>Monday – Saturday</span>
-                <span className="text-white font-medium">10 AM – 10 PM</span>
-              </li>
-              <li className="flex justify-between border-b border-white/10 pb-2">
-                <span>Sunday</span>
-                <span className="text-white font-medium">10:30 AM – 2 PM</span>
+                <span>Monday – Sunday</span>
+                <span className="text-white font-medium">10:00 AM – 6:00 PM</span>
               </li>
               <li className="pt-2">
                 <a
