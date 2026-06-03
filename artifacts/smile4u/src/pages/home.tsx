@@ -1,7 +1,6 @@
 import { HeroSection } from "@/components/HeroSection";
 import { StatsCounter } from "@/components/StatsCounter";
 import { ServiceCard } from "@/components/ServiceCard";
-import { DoctorCard } from "@/components/DoctorCard";
 import { TestimonialCard } from "@/components/TestimonialCard";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
@@ -10,13 +9,10 @@ import {
   ArrowRight, Stethoscope, Sparkles, Shield, Baby,
   Smile, Activity, Syringe, CheckCircle2,
   Smile as SmileIcon, Zap, Crown,
-  HeartPulse, Users, Award, Star
+  HeartPulse, Star
 } from "lucide-react";
 
 import doctor1 from "@/assets/doctor1.png";
-import doctor2 from "@/assets/doctor2.png";
-import doctor3 from "@/assets/doctor3.png";
-import doctor4 from "@/assets/doctor4.png";
 
 import gallery1 from "@/assets/gallery1.png";
 import gallery2 from "@/assets/gallery2.png";
@@ -26,105 +22,29 @@ import gallery5 from "@/assets/gallery5.png";
 import gallery6 from "@/assets/gallery6.png";
 
 const stats = [
-  { end: 30587, label: "Happy Smiles Created", icon: SmileIcon },
-  { end: 18256, label: "Root Canal Treatments", icon: Stethoscope },
-  { end: 11254, label: "Milk Teeth Treated", icon: Baby },
-  { end: 1282,  label: "Teeth Extracted", icon: Activity },
-  { end: 2681,  label: "Dental Implants", icon: Shield },
-  { end: 4528,  label: "Dental Braces", icon: HeartPulse },
-  { end: 1589,  label: "Clear Aligners", icon: Crown },
-  { end: 5,     label: "Specialized Dentists", icon: Users, suffix: "+" },
+  { end: 5000,  label: "Happy Smiles Created",   icon: SmileIcon },
+  { end: 2000,  label: "Root Canal Treatments",   icon: Stethoscope },
+  { end: 1500,  label: "Pediatric Patients",      icon: Baby },
+  { end: 800,   label: "Teeth Extracted",         icon: Activity },
+  { end: 300,   label: "Dental Implants",         icon: Shield },
+  { end: 600,   label: "Orthodontic Cases",       icon: HeartPulse },
+  { end: 200,   label: "Whitening Sessions",      icon: Sparkles },
+  { end: 1,     label: "Specialist Doctor",       icon: Star, suffix: "" },
 ];
 
 const featuredServices = [
-  {
-    icon: Stethoscope,
-    title: "Root Canal Treatment",
-    description: "Pain-free, precision root canal therapy using rotary endodontics for lasting relief.",
-    image: gallery4,
-  },
-  {
-    icon: Sparkles,
-    title: "Teeth Whitening",
-    description: "Professional-grade whitening for a brighter, more confident smile in just one session.",
-    image: gallery2,
-  },
-  {
-    icon: Shield,
-    title: "Dental Implants",
-    description: "Permanent, natural-looking implants anchored securely for the perfect bite.",
-    image: gallery5,
-  },
-  {
-    icon: Baby,
-    title: "Pediatric Dental Care",
-    description: "Gentle, child-friendly dentistry designed to make your little ones love the dentist.",
-    image: gallery1,
-  },
-  {
-    icon: Syringe,
-    title: "Conscious Sedation",
-    description: "Laughing gas sedation for completely anxiety-free dental experiences for all ages.",
-    image: gallery6,
-  },
-  {
-    icon: Smile,
-    title: "Smile Makeover",
-    description: "Comprehensive aesthetic transformation tailored to your facial structure and goals.",
-    image: gallery3,
-  },
-];
-
-const doctors = [
-  {
-    name: "Dr. Sajid S. Shaikh",
-    degree: "MDS",
-    specialization: "Prosthodontist & Implantologist",
-    credentials: "NYU New York Cosmetic Dentistry • Italy Basal Implantology",
-    image: doctor3,
-  },
-  {
-    name: "Dr. Warisha Sajid",
-    degree: "MDS",
-    specialization: "Paediatric & Preventive Dentist",
-    credentials: "Specialist in Children's Dental Care",
-    image: doctor2,
-  },
-  {
-    name: "Dr. Aarti Jagtap",
-    degree: "MDS",
-    specialization: "Orthodontist",
-    credentials: "Braces & Clear Aligner Specialist",
-    image: doctor4,
-  },
-  {
-    name: "Dr. Shabista Farooqui",
-    degree: "MDS",
-    specialization: "Periodontist & Implantologist",
-    credentials: "Gum Specialist & Implant Expert",
-    image: doctor1,
-  },
+  { icon: Stethoscope, title: "Root Canal Treatment", description: "Pain-free, precision root canal therapy using rotary endodontics for lasting relief.", image: gallery4 },
+  { icon: Sparkles,    title: "Teeth Whitening",      description: "Professional-grade whitening for a brighter, more confident smile in just one session.", image: gallery2 },
+  { icon: Shield,      title: "Dental Implants",      description: "Permanent, natural-looking implants anchored securely for the perfect bite.", image: gallery5 },
+  { icon: Baby,        title: "Pediatric Dental Care", description: "Gentle, child-friendly dentistry designed to make your little ones love the dentist.", image: gallery1 },
+  { icon: Syringe,     title: "Conscious Sedation",   description: "Laughing gas sedation for completely anxiety-free dental experiences for all ages.", image: gallery6 },
+  { icon: Smile,       title: "Orthodontic Braces",   description: "Metal, ceramic braces and clear aligners for a perfectly aligned smile.", image: gallery3 },
 ];
 
 const testimonials = [
-  {
-    name: "Priya K.",
-    location: "Mumbai",
-    treatment: "Dental Implants",
-    quote: "Dr. Sajid transformed my smile completely. The implants look and feel like natural teeth! Highly recommend this clinic for premium care.",
-  },
-  {
-    name: "Rahul M.",
-    location: "Kurla",
-    treatment: "Pediatric Care",
-    quote: "My daughter used to fear dentists. Dr. Warisha made her love coming here. The environment is so calming and professional.",
-  },
-  {
-    name: "Fatima A.",
-    location: "Mumbai",
-    treatment: "Root Canal",
-    quote: "Best root canal experience ever — completely painless! The clinic is spotless and feels like a luxury medical spa.",
-  },
+  { name: "Priya S.", location: "Bihar", treatment: "Dental Implants", quote: "Dr. Aditya Bhushan transformed my smile completely. The implants look and feel like natural teeth! Highly recommend Bhushan Dental Clinic for excellent care." },
+  { name: "Rahul K.", location: "Naya Gaon", treatment: "Pediatric Care", quote: "My daughter used to fear dentists. Dr. Bhushan made her love coming here. The environment is so calming and professional." },
+  { name: "Fatima A.", location: "Bihar", treatment: "Root Canal", quote: "Best root canal experience — completely painless! The clinic is clean and Dr. Bhushan is very gentle and thorough." },
 ];
 
 export default function Home() {
@@ -135,20 +55,13 @@ export default function Home() {
       {/* Stats Section */}
       <section className="py-20 bg-muted/30">
         <div className="container mx-auto px-4 md:px-6">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center mb-12"
-          >
-            <span className="inline-block py-1 px-4 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-4 uppercase tracking-wider">
-              Our Track Record
-            </span>
+          <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
+            <span className="inline-block py-1 px-4 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-4 uppercase tracking-wider">Our Track Record</span>
             <h2 className="text-3xl md:text-4xl font-serif font-bold">Numbers That Speak</h2>
           </motion.div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
             {stats.map((stat, i) => (
-              <StatsCounter key={i} end={stat.end} label={stat.label} icon={stat.icon} suffix={stat.suffix ?? "+"} />
+              <StatsCounter key={i} end={stat.end} label={stat.label} icon={stat.icon} suffix={stat.suffix !== undefined ? stat.suffix : "+"} />
             ))}
           </div>
         </div>
@@ -157,20 +70,12 @@ export default function Home() {
       {/* Quality Services Description */}
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4 md:px-6 max-w-4xl text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
+          <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <span className="inline-block py-1 px-4 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-4 uppercase tracking-wider">
               Quality Services
             </span>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              The services provided by Smile 4U Family Dental Clinic include regular oral checkups, 
-              teeth cleaning, fillings and restorations, root canal treatment, fixed teeth, 
-              removable teeth, complete dentures, dental implants, pediatric dental care, 
-              orthodontic treatment, laser dentistry, cosmetic dentistry, and superspecialized consultations — 
-              all delivered under one roof with international standards of care.
+              Bhushan Dental Clinic offers regular oral checkups, teeth cleaning, fillings and restorations, root canal treatment, fixed and removable teeth, complete dentures, dental implants, pediatric dental care, orthodontic treatment, cosmetic dentistry, and superspecialized consultations — all delivered with a commitment to patient comfort and long-term oral health.
             </p>
           </motion.div>
         </div>
@@ -180,29 +85,22 @@ export default function Home() {
       <section className="py-24 bg-gradient-to-br from-primary/5 to-background">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -24 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-            >
+            <motion.div initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
               <span className="inline-block py-1 px-4 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-6 uppercase tracking-wider">
-                Est. 2007
+                Our Clinic
               </span>
               <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">
-                Redefining Dental Care in Mumbai
+                Trusted Dental Care in Bihar
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                For 17+ years, Smile 4U Family Dental Clinic has been synonymous with trust, precision, 
-                and luxury in dental healthcare. We combine international standards, imported equipment, 
-                and the expertise of highly specialized MDS doctors to deliver life-changing results.
+                Bhushan Dental Clinic is dedicated to delivering professional, compassionate dental care to families in Naya Gaon, Bihar. Led by Dr. Aditya Bhushan, we combine modern treatment methods with a genuine focus on patient comfort and lasting oral health.
               </p>
               <div className="space-y-3 mb-10">
                 {[
-                  "Imported, state-of-the-art equipment",
+                  "Modern dental equipment",
                   "All treatments under one roof",
-                  "5 highly specialized MDS doctors",
-                  "International-standard sterilization protocols",
+                  "Led by Dr. Aditya Bhushan",
+                  "Patient-first, pain-free approach",
                 ].map((point, i) => (
                   <div key={i} className="flex items-center gap-3">
                     <CheckCircle2 className="w-5 h-5 text-accent shrink-0" />
@@ -216,15 +114,9 @@ export default function Home() {
                 </Button>
               </Link>
             </motion.div>
-            <motion.div
-              initial={{ opacity: 0, x: 24 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="grid grid-cols-2 gap-4"
-            >
+            <motion.div initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.1 }} className="grid grid-cols-2 gap-4">
               {[gallery1, gallery2, gallery3, gallery4].map((img, i) => (
-                <div key={i} className={`overflow-hidden rounded-2xl shadow-lg ${i === 0 ? "row-span-1" : ""}`}>
+                <div key={i} className="overflow-hidden rounded-2xl shadow-lg">
                   <img src={img} alt="Clinic" className="w-full h-40 object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               ))}
@@ -241,8 +133,8 @@ export default function Home() {
               <span className="inline-block py-1 px-4 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-4 uppercase tracking-wider">
                 Our Treatments
               </span>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4">World-Class Treatments</h2>
-              <p className="text-lg text-muted-foreground">From routine checkups to full mouth rehabilitation — pain-free dentistry using the latest global technologies.</p>
+              <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4">Comprehensive Treatments</h2>
+              <p className="text-lg text-muted-foreground">From routine checkups to dental implants and orthodontics — all treatments under one roof.</p>
             </div>
             <Link href="/treatments">
               <Button className="rounded-full gap-2 bg-accent hover:bg-accent/90 text-white shrink-0">
@@ -250,7 +142,6 @@ export default function Home() {
               </Button>
             </Link>
           </div>
-
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {featuredServices.map((service, index) => (
               <ServiceCard key={index} index={index} {...service} />
@@ -259,23 +150,52 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Doctors Section */}
+      {/* Meet Dr. Aditya Bhushan */}
       <section className="py-24 bg-muted/20">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="inline-block py-1 px-4 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-4 uppercase tracking-wider">
-              Meet The Team
+              Your Doctor
             </span>
-            <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Our Specialist Doctors</h2>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Meet Dr. Aditya Bhushan</h2>
             <p className="text-lg text-muted-foreground">
-              Each doctor is an MDS postgraduate specialist — masters of their craft — ensuring you receive the finest standard of dental care.
+              Founder and Lead Dentist at Bhushan Dental Clinic, dedicated to compassionate, modern dental care for every patient.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {doctors.map((doctor, index) => (
-              <DoctorCard key={index} index={index} {...doctor} />
-            ))}
+          <div className="max-w-3xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="bg-white rounded-3xl border border-border/60 shadow-xl overflow-hidden"
+            >
+              <div className="grid md:grid-cols-2 gap-0">
+                <div className="relative overflow-hidden min-h-[300px]">
+                  <img src={doctor1} alt="Dr. Aditya Bhushan" className="w-full h-full object-cover" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-foreground/20 to-transparent" />
+                </div>
+                <div className="p-8 md:p-10 flex flex-col justify-center">
+                  <div className="inline-flex items-center gap-2 bg-accent/10 text-accent rounded-full px-3 py-1 text-xs font-semibold mb-4 w-fit">
+                    <Star className="w-3.5 h-3.5 fill-current" />
+                    Lead Dental Surgeon
+                  </div>
+                  <h3 className="text-3xl font-serif font-bold text-foreground mb-1">Dr. Aditya Bhushan</h3>
+                  <p className="text-muted-foreground text-sm font-medium mb-2">Chief Dental Surgeon & Founder</p>
+                  <p className="text-muted-foreground text-sm mb-6">Bhushan Dental Clinic, Naya Gaon, Bihar</p>
+                  <div className="h-px w-12 bg-accent/30 mb-6" />
+                  <p className="text-muted-foreground text-sm leading-relaxed mb-6">
+                    Dr. Aditya Bhushan provides comprehensive dental care with a focus on patient comfort, modern treatment methods, and long-term oral health. His patient-first approach has made Bhushan Dental Clinic a trusted name in Bihar.
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {["Root Canal", "Implants", "Braces", "Whitening", "Paediatric", "Cosmetics"].map((s) => (
+                      <span key={s} className="text-xs bg-primary/8 text-primary border border-primary/20 rounded-full px-3 py-1 font-medium">{s}</span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </motion.div>
           </div>
         </div>
       </section>
@@ -290,80 +210,41 @@ export default function Home() {
             </span>
             <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6 text-white">Stories of Transformation</h2>
             <p className="text-lg text-white/70 max-w-2xl mx-auto">
-              Don't just take our word for it. Hear from the thousands whose smiles and lives have been transformed.
+              Hear from patients whose smiles and lives have been changed at Bhushan Dental Clinic.
             </p>
           </div>
-
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {testimonials.map((test, index) => (
               <TestimonialCard key={index} index={index} {...test} />
             ))}
           </div>
-
-          <div className="text-center mt-12">
-            <Link href="/testimonials">
-              <Button variant="outline" className="bg-transparent text-white border-white/40 hover:bg-white hover:text-foreground rounded-full px-8">
-                Read All Reviews
-              </Button>
-            </Link>
-          </div>
         </div>
       </section>
 
-      {/* Awards / Trust Row */}
-      <section className="py-16 bg-white border-y border-border/50">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="flex flex-wrap justify-center gap-10 md:gap-16 items-center">
-            {[
-              { icon: Award, label: "17+ Years of Excellence" },
-              { icon: Star, label: "30,000+ Happy Patients" },
-              { icon: Shield, label: "International Standards" },
-              { icon: Users, label: "5 MDS Specialists" },
-              { icon: Zap, label: "Advanced Laser Dentistry" },
-            ].map(({ icon: Icon, label }, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="flex items-center gap-3 text-muted-foreground"
-              >
-                <Icon className="w-5 h-5 text-accent" />
-                <span className="text-sm font-semibold">{label}</span>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Banner */}
-      <section className="py-24 bg-gradient-to-br from-accent via-accent/90 to-primary relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-white/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
-
-        <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
-          <h2 className="text-4xl md:text-6xl font-serif font-bold text-white mb-8">Ready for Your Dream Smile?</h2>
-          <p className="text-xl text-white/90 mb-12 max-w-2xl mx-auto">
-            Book your consultation today and take the first step towards perfect oral health in a truly premium environment.
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link href="/contact">
-              <Button size="lg" variant="secondary" className="rounded-full text-lg px-8 py-6 font-semibold" data-testid="home-cta-book">
-                Book Appointment
-              </Button>
-            </Link>
-            <a
-              href="https://wa.me/918299219918?text=Hello%20Smile%204U%20Family%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20a%20dental%20appointment."
-              target="_blank"
-              rel="noopener noreferrer"
-              data-testid="home-cta-whatsapp"
-            >
-              <Button size="lg" variant="outline" className="rounded-full text-lg px-8 py-6 bg-transparent text-white border-white/40 hover:bg-white hover:text-accent font-semibold">
-                WhatsApp Us
-              </Button>
-            </a>
-          </div>
+      {/* Final CTA */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 md:px-6 text-center max-w-3xl">
+          <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+            <span className="inline-block py-1 px-4 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-6 uppercase tracking-wider">
+              Ready to Start?
+            </span>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Your Perfect Smile Awaits</h2>
+            <p className="text-xl text-muted-foreground mb-10 leading-relaxed">
+              Book a consultation with Dr. Aditya Bhushan today. Our team at Bhushan Dental Clinic is ready to give you the dental care you deserve.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Link href="/contact">
+                <Button size="lg" className="rounded-full px-10 py-6 text-base bg-accent hover:bg-accent/90 text-white font-semibold shadow-xl">
+                  Book Appointment
+                </Button>
+              </Link>
+              <a href="https://wa.me/919892616242?text=Hello%20Bhushan%20Dental%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer">
+                <Button size="lg" variant="outline" className="rounded-full px-10 py-6 text-base border-accent text-accent hover:bg-accent hover:text-white font-semibold">
+                  WhatsApp Us
+                </Button>
+              </a>
+            </div>
+          </motion.div>
         </div>
       </section>
     </div>

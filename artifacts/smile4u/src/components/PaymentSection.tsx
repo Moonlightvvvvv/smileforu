@@ -4,7 +4,7 @@ import { QrCode, Smartphone, ShieldCheck, CreditCard } from "lucide-react";
 export function PaymentSection() {
   // Replace these placeholders when ready
   const UPI_ID = "yourupiid@bank"; // e.g. drsajid@upi
-  const UPI_NAME = "Smile 4U Family Dental Clinic";
+  const UPI_NAME = "Bhushan Dental Clinic";
   const UPI_LINK = `upi://pay?pa=${UPI_ID}&pn=${encodeURIComponent(UPI_NAME)}&cu=INR`;
 
   return (

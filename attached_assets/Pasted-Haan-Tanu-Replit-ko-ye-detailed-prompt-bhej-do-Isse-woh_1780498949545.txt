@@ -1,0 +1,269 @@
+Haan Tanu, Replit ko ye detailed prompt bhej do. Isse woh poori site update kar dega:
+
+---
+
+**PROMPT FOR REPLIT AI**
+
+Update the entire dental clinic website with the following changes:
+
+### 1. Clinic Branding
+
+* Remove all references to:
+
+  * "Smile 4U"
+  * "Smile4U Family Dental Clinic"
+
+Replace everywhere with:
+
+**Bhushan Dental Clinic**
+
+or
+
+**Dr. Bhushan Dental Clinic**
+
+(use whichever fits better in the section).
+
+---
+
+### 2. Main Doctor Section
+
+Currently there are multiple doctors shown in the "Our Specialist Doctors" section.
+
+Remove all doctor cards.
+
+Keep only one doctor card:
+
+**Dr. Aditya Bhushan**
+
+Designation:
+
+* Chief Dental Surgeon
+* Founder & Lead Dentist
+
+Update the section heading from:
+
+**Our Specialist Doctors**
+
+to
+
+**Meet Dr. Aditya Bhushan**
+
+Add a professional description:
+
+> Dr. Aditya Bhushan is the lead dentist and founder of Bhushan Dental Clinic. He provides comprehensive dental care with a focus on patient comfort, modern treatment methods, and long-term oral health.
+
+---
+
+### 3. Contact Information
+
+Replace all phone numbers across the website with:
+
+**9892616242**
+
+This includes:
+
+* Header
+* Footer
+* Contact page
+* Appointment forms
+* Call buttons
+* Floating contact buttons
+* Mobile menu
+
+---
+
+### 4. Address Update
+
+Replace all Mumbai-related addresses.
+
+Use:
+
+**Bhushan Dental Clinic**
+Naya Gaon,
+Bihar - 841217,
+India
+
+Use this address everywhere:
+
+* Footer
+* Contact page
+* Google Maps section
+* Appointment section
+* Contact cards
+
+Remove all Mumbai references completely.
+
+---
+
+### 5. Treatments Pages
+
+Currently treatment cards only show basic information.
+
+Every treatment card should open a detailed page or modal.
+
+Examples:
+
+#### Root Canal Treatment
+
+Include:
+
+* What is Root Canal?
+* Symptoms
+* Procedure
+* Benefits
+* Recovery
+* FAQ
+
+#### Dental Implants
+
+Include:
+
+* What are implants?
+* Procedure
+* Benefits
+* Recovery
+* FAQ
+
+#### Braces
+
+Include:
+
+* Types of braces
+* Treatment duration
+* Benefits
+* FAQ
+
+#### Teeth Whitening
+
+Include:
+
+* Procedure
+* Benefits
+* Safety
+* FAQ
+
+#### Pediatric Dentistry
+
+Include:
+
+* Child dental care
+* Preventive treatments
+* FAQ
+
+Every treatment card must have:
+
+**Learn More** button
+
+and clicking it should open the complete treatment information page.
+
+---
+
+### 6. Navigation Improvements
+
+Ensure all menu items are fully clickable and working:
+
+* Home
+* About
+* Treatments
+* Gallery
+* Testimonials
+* Contact
+
+Smooth scrolling should work properly.
+
+---
+
+### 7. Appointment Form
+
+Appointment form should:
+
+* Validate all fields
+* Show success message
+* Be mobile responsive
+* Have proper placeholders
+
+Fields:
+
+* Name
+* Phone Number
+* Email
+* Preferred Date
+* Treatment Required
+* Message
+
+---
+
+### 8. Logo
+
+Create a modern professional dental logo.
+
+Requirements:
+
+* Tooth icon
+* Clean minimal design
+* Professional dental branding
+* Colors: White, Blue, Navy Blue
+* Clinic name:
+  **Bhushan Dental Clinic**
+
+Use logo in:
+
+* Header
+* Footer
+* Favicon
+
+---
+
+### 9. SEO Improvements
+
+Update:
+
+* Page title
+* Meta description
+* Open Graph tags
+
+Example:
+
+Title:
+**Bhushan Dental Clinic | Best Dental Care in Bihar**
+
+Meta Description:
+**Bhushan Dental Clinic provides root canal treatment, braces, dental implants, teeth whitening and complete dental care in Bihar.**
+
+---
+
+### 10. Mobile Optimization
+
+Ensure:
+
+* Perfect mobile responsiveness
+* Fast loading
+* Proper spacing
+* Working hamburger menu
+* Responsive treatment cards
+* Responsive appointment form
+
+---
+
+### 11. Final Cleanup
+
+Remove:
+
+* Dummy doctors
+* Demo content
+* Placeholder text
+* Mumbai references
+* Unused images
+
+Replace with:
+
+* Real clinic branding
+* Single doctor profile (Dr. Aditya Bhushan)
+* Bihar address
+* Correct phone number (9892616242)
+
+Make the entire website look like a professional, modern, trustworthy dental clinic website for **Bhushan Dental Clinic**.
+
+---
+
+Ye prompt kaafi detailed hai, Replit AI ko directly paste kar dogi toh woh almost saari changes ek hi baar mein kar dega.
