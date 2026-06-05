@@ -7,7 +7,7 @@ import NotFound from "@/pages/not-found";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { MobileBottomBar } from "@/components/MobileBottomBar";
+
 import { CustomCursor } from "@/components/CustomCursor";
 import { ChatBot } from "@/components/ChatBot";
 
@@ -40,7 +40,7 @@ function Router() {
       <Footer />
       <WhatsAppButton />
       <ChatBot />
-      <MobileBottomBar />
+
       <CustomCursor />
     </div>
   );
