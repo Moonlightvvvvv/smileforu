@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "wouter";
 import { useState } from "react";
 import { X, ZoomIn } from "lucide-react";
 
@@ -29,6 +30,22 @@ export default function Gallery() {
             <p className="text-xl text-muted-foreground leading-relaxed">
               Take a tour of our premium facilities and see the advanced technology that powers our world-class treatments.
             </p>
+            <p className="mt-4 text-muted-foreground leading-relaxed">
+              Bhushan Dental Clinic sits on Main Road in Nayagaon, Bihar, a short
+              drive from Sasaram. Every room is set up for comfortable,
+              single-visit dentistry: a dedicated treatment chair, sterilised
+              instrument trays for each patient, and a quiet consultation corner
+              where Dr. Aditya Bhushan explains your X-rays before anything
+              begins. Browse the photos, then{" "}
+              <Link href="/contact" className="font-semibold text-accent underline">
+                book a visit
+              </Link>{" "}
+              or{" "}
+              <Link href="/treatments" className="font-semibold text-accent underline">
+                see our treatments
+              </Link>
+              .
+            </p>
           </motion.div>
         </div>
       </section>
@@ -47,7 +64,9 @@ export default function Gallery() {
             >
               <img 
                 src={img} 
-                alt={`Gallery image ${index + 1}`} 
+                alt={`Bhushan Dental Clinic, Nayagaon, Bihar - clinic photo ${index + 1}`}
+                loading="lazy"
+                decoding="async" 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
