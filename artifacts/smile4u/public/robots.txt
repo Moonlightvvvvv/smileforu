@@ -1,2 +1,9 @@
+# Bhushan Dental Clinic, Nayagaon, Bihar
 User-agent: *
 Allow: /
+
+# Block nothing that matters for search; keep utility paths out of the index
+Disallow: /assets/
+Disallow: /404
+
+Sitemap: https://bhushan-dental-clinic.vercel.app/sitemap.xml

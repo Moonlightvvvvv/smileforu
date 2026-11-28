@@ -2,10 +2,15 @@ import { motion } from "framer-motion";
 import { QrCode, Smartphone, ShieldCheck, CreditCard } from "lucide-react";
 
 export function PaymentSection() {
-  // Replace these placeholders when ready
-  const UPI_ID = "yourupiid@bank"; // e.g. drsajid@upi
+  // Set the clinic's real UPI ID here (e.g. "bhushandental@upi") to switch the
+  // payment block on. While it is left as a placeholder the section stays hidden,
+  // so patients never see a "coming soon" QR code on the live site.
+  const UPI_ID = "yourupiid@bank";
   const UPI_NAME = "Bhushan Dental Clinic";
   const UPI_LINK = `upi://pay?pa=${UPI_ID}&pn=${encodeURIComponent(UPI_NAME)}&cu=INR`;
+  const isPlaceholder = !UPI_ID || UPI_ID === "yourupiid@bank";
+
+  if (isPlaceholder) return null;
 
   return (
     <motion.div

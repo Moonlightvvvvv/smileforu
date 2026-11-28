@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Link } from "wouter";
-import heroImg from "@/assets/hero.png";
+import heroImg from "@/assets/hero.webp";
 import { Star, ShieldCheck, Award } from "lucide-react";
 
 export function HeroSection() {
@@ -10,7 +10,16 @@ export function HeroSection() {
   return (
     <section className="relative min-h-[92vh] flex items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-cover bg-center bg-no-repeat" style={{ backgroundImage: `url(${heroImg})` }} />
+        {/* Real <img> instead of a CSS background: indexable, lazy-safe and the LCP element can be prioritised */}
+        <img
+          src={heroImg}
+          alt="Reception and treatment area at Bhushan Dental Clinic, Main Road, Nayagaon, Bihar"
+          width={1408}
+          height={768}
+          fetchPriority="high"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+        />
         <div className="absolute inset-0 bg-gradient-to-r from-background/97 via-background/85 to-background/20" />
       </div>
 

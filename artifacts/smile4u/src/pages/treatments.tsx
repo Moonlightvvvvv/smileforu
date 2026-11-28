@@ -9,14 +9,14 @@ import {
   Wrench, AlignCenter, Layers, Info
 } from "lucide-react";
 
-import gallery1 from "@/assets/gallery1.png";
-import gallery2 from "@/assets/gallery2.png";
-import gallery3 from "@/assets/gallery3.png";
-import gallery4 from "@/assets/gallery4.png";
-import gallery5 from "@/assets/gallery5.png";
-import gallery6 from "@/assets/gallery6.png";
-import gallery7 from "@/assets/gallery7.png";
-import gallery8 from "@/assets/gallery8.png";
+import gallery1 from "@/assets/gallery1.webp";
+import gallery2 from "@/assets/gallery2.webp";
+import gallery3 from "@/assets/gallery3.webp";
+import gallery4 from "@/assets/gallery4.webp";
+import gallery5 from "@/assets/gallery5.webp";
+import gallery6 from "@/assets/gallery6.webp";
+import gallery7 from "@/assets/gallery7.webp";
+import gallery8 from "@/assets/gallery8.webp";
 
 const allServices = [
   { icon: ClipboardCheck, title: "Regular Oral Checkups", description: "Comprehensive oral health examinations to detect issues early and maintain optimal dental wellness. Recommended every 6 months.", image: gallery1, tag: "Preventive" },
@@ -88,7 +88,7 @@ export default function Treatments() {
                 >
                   {/* Image */}
                   <div className="relative h-52 overflow-hidden">
-                    <img src={service.image} alt={service.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                    <img loading="lazy" decoding="async" src={service.image} alt={service.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                     <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 via-transparent to-transparent" />
                     <div className="absolute top-4 right-4">
                       <span className={`text-xs font-bold px-3 py-1 rounded-full ${tagColors[service.tag] ?? "bg-primary/10 text-primary"}`}>

@@ -22,14 +22,15 @@ import {
   Star,
 } from "lucide-react";
 
-import doctor1 from "@/assets/doctor1.png";
+import { FAQS } from "@/lib/seo";
+import doctor1 from "@/assets/doctor1.webp";
 
-import gallery1 from "@/assets/gallery1.png";
-import gallery2 from "@/assets/gallery2.png";
-import gallery3 from "@/assets/gallery3.png";
-import gallery4 from "@/assets/gallery4.png";
-import gallery5 from "@/assets/gallery5.png";
-import gallery6 from "@/assets/gallery6.png";
+import gallery1 from "@/assets/gallery1.webp";
+import gallery2 from "@/assets/gallery2.webp";
+import gallery3 from "@/assets/gallery3.webp";
+import gallery4 from "@/assets/gallery4.webp";
+import gallery5 from "@/assets/gallery5.webp";
+import gallery6 from "@/assets/gallery6.webp";
 
 const stats = [
   { end: 5000, label: "Happy Smiles Created", icon: SmileIcon },
@@ -223,9 +224,9 @@ export default function Home() {
             >
               {[gallery1, gallery2, gallery3, gallery4].map((img, i) => (
                 <div key={i} className="overflow-hidden rounded-2xl shadow-lg">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={img}
-                    alt="Clinic"
+                    alt="Inside Bhushan Dental Clinic, Nayagaon, Bihar"
                     className="w-full h-40 object-cover hover:scale-105 transition-transform duration-500"
                   />
                 </div>
@@ -291,7 +292,7 @@ export default function Home() {
             >
               <div className="grid md:grid-cols-2 gap-0">
                 <div className="relative overflow-hidden min-h-[300px]">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={doctor1}
                     alt="Dr. Aditya Bhushan"
                     className="w-full h-full object-cover"
@@ -364,6 +365,54 @@ export default function Home() {
               <TestimonialCard key={index} index={index} {...test} />
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* FAQ — visible content that matches the FAQPage structured data */}
+      <section className="py-24 bg-muted/20" id="faq">
+        <div className="container mx-auto px-4 md:px-6 max-w-4xl">
+          <div className="text-center mb-14">
+            <span className="inline-block py-1 px-4 rounded-full bg-accent/10 text-accent text-sm font-semibold mb-4 uppercase tracking-wider">
+              Common Questions
+            </span>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold mb-4">
+              Questions Patients Ask Us
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              Straight answers about timings, treatment cost and pain — from Dr.
+              Aditya Bhushan's desk in Nayagaon, Bihar.
+            </p>
+          </div>
+          <div className="space-y-4">
+            {FAQS.map((item, i) => (
+              <details
+                key={i}
+                className="group rounded-2xl border border-border bg-white p-6 shadow-sm open:shadow-md transition-shadow"
+                open={i === 0}
+              >
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left text-lg font-semibold text-foreground marker:hidden">
+                  {item.q}
+                  <span className="shrink-0 text-accent transition-transform duration-300 group-open:rotate-45">
+                    +
+                  </span>
+                </summary>
+                <p className="mt-3 text-muted-foreground leading-relaxed">
+                  {item.a}
+                </p>
+              </details>
+            ))}
+          </div>
+          <p className="mt-10 text-center text-muted-foreground">
+            Still unsure? Call{" "}
+            <a className="font-semibold text-accent" href="tel:+919892616242">
+              +91 98926 16242
+            </a>{" "}
+            or{" "}
+            <Link href="/contact" className="font-semibold text-accent underline">
+              book an appointment
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

@@ -22,7 +22,7 @@ export function ServiceCard({ icon: Icon, title, description, index, image }: Se
       >
         {/* Image with zoom */}
         <div className="relative h-48 overflow-hidden">
-          <img
+          <img loading="lazy" decoding="async"
             src={image}
             alt={title}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"

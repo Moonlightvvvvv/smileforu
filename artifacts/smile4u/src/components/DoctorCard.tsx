@@ -19,7 +19,7 @@ export function DoctorCard({ name, degree, specialization, credentials, image, i
       className="group bg-white rounded-3xl overflow-hidden border border-border/60 shadow-sm hover:shadow-2xl hover:shadow-primary/10 transition-all duration-500 hover:-translate-y-2"
     >
       <div className="aspect-[4/5] overflow-hidden relative">
-        <img
+        <img loading="lazy" decoding="async"
           src={image}
           alt={name}
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"

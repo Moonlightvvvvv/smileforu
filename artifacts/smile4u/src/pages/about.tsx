@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { CheckCircle2, Award, Users, Heart, Star } from "lucide-react";
-import clinicImg from "@/assets/gallery6.png";
-import doctorImg from "@/assets/doctor1.png";
+import clinicImg from "@/assets/gallery6.webp";
+import doctorImg from "@/assets/doctor1.webp";
 
 export default function About() {
   return (
@@ -27,7 +27,7 @@ export default function About() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-              <img src={clinicImg} alt="Bhushan Dental Clinic" className="rounded-3xl shadow-2xl w-full object-cover aspect-[4/3]" />
+              <img loading="lazy" decoding="async" src={clinicImg} alt="Bhushan Dental Clinic" className="rounded-3xl shadow-2xl w-full object-cover aspect-[4/3]" />
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="space-y-6">
               <h2 className="text-4xl font-serif font-bold">Trusted Dental Care in Bihar</h2>
@@ -67,7 +67,7 @@ export default function About() {
             >
               <div className="grid md:grid-cols-2 gap-0">
                 <div className="relative overflow-hidden">
-                  <img src={doctorImg} alt="Dr. Aditya Bhushan" className="w-full h-full object-cover min-h-[320px]" />
+                  <img loading="lazy" decoding="async" src={doctorImg} alt="Dr. Aditya Bhushan" className="w-full h-full object-cover min-h-[320px]" />
                   <div className="absolute inset-0 bg-gradient-to-t from-foreground/30 to-transparent" />
                 </div>
                 <div className="p-8 md:p-10 flex flex-col justify-center">
